@@ -1,0 +1,54 @@
+/* Body & layout */
+body{
+    margin:0;
+    background: darkgray;
+    overflow: hidden;
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Buttons */
+#verticalBtn {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button{
+    border:none;
+    border-radius:5px;
+    padding:5px 10px;
+    cursor:pointer;
+    background: #333;
+    color: white;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover{
+    color: yellow;
+    background: #555;
+}
+
+/* Car Canvas */
+#Carcanvas{
+    position: absolute;
+    top:0;
+    left:0;
+    background: lightgray;
+    z-index:1;
+}
+
+/* Network Canvas */
+#Networkcanvas{
+    position: absolute;
+    top:0;
+    left:260px; /* leave space for buttons + car canvas */
+    background: black;
+    z-index:1;
+}
